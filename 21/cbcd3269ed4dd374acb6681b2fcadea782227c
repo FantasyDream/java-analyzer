@@ -1,0 +1,16 @@
+crates/hir-def/src/lombok.rs
+  h_1cd0f22fd6a213 608-616,625,640-647,1555,1565,1592,2339-2357
+crates/ide-diagnostics/src/lib.rs
+  h_1cd0f22fd6a213 9785-9840
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "21cbcd3269ed4dd374acb6681b2fcadea782227c",
+  "prompts": {},
+  "humans": {
+    "h_1cd0f22fd6a213": {
+      "author": "diwen.zhang <diwen.zhang@lkcoffee.com>"
+    }
+  }
+}
