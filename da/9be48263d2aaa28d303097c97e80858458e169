@@ -1,0 +1,28 @@
+crates/hir-def/src/lib.rs
+  h_1cd0f22fd6a213 45
+crates/hir-def/src/lombok.rs
+  h_1cd0f22fd6a213 31-61
+crates/hir/src/lib.rs
+  h_1cd0f22fd6a213 17-18
+crates/hir/src/semantics.rs
+  h_1cd0f22fd6a213 610,617-620
+crates/ide-completion/src/context.rs
+  h_1cd0f22fd6a213 775-776,778,796,803-807
+crates/ide-diagnostics/src/annotation_use.rs
+  h_1cd0f22fd6a213 10-12,67,70-74,88,97,116-117,143-150,195,199-205,207,217,225,229,233-238
+crates/ide-diagnostics/src/lib.rs
+  h_1cd0f22fd6a213 1102-1104,1128,5360-5424
+crates/ide/src/tests.rs
+  h_1cd0f22fd6a213 3536-3589
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "da9be48263d2aaa28d303097c97e80858458e169",
+  "prompts": {},
+  "humans": {
+    "h_1cd0f22fd6a213": {
+      "author": "diwen.zhang <diwen.zhang@lkcoffee.com>"
+    }
+  }
+}
