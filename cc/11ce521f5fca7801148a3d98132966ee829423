@@ -1,0 +1,18 @@
+crates/hir-ty/src/infer/expr.rs
+  h_1cd0f22fd6a213 2679,3825,5162-5163,5165-5168,5190,5193,5196-5198,5208,5212,5214-5225,5227-5229,5231,5789-5802,5807-5809
+crates/hir-ty/src/method_resolution.rs
+  h_1cd0f22fd6a213 39-40,42,46-48,906-907,909,918-983
+crates/ide-diagnostics/src/lib.rs
+  h_1cd0f22fd6a213 15018-15123
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "cc11ce521f5fca7801148a3d98132966ee829423",
+  "prompts": {},
+  "humans": {
+    "h_1cd0f22fd6a213": {
+      "author": "diwen.zhang <diwen.zhang@lkcoffee.com>"
+    }
+  }
+}
